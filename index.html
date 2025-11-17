@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mac Desktop Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Menu Bar -->
+    <div id="menu-bar">
+        <div class="menu-left">
+            <div class="apple-menu">
+                <i class="fab fa-apple"></i>
+            </div>
+            <div class="app-menu">
+                <span>文件</span>
+                <span>编辑</span>
+                <span>显示</span>
+                <span>窗口</span>
+                <span>帮助</span>
+            </div>
+        </div>
+        <div class="menu-right">
+            <div class="spotlight">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="system-icons">
+                <i class="fas fa-wifi"></i>
+                <i class="fab fa-bluetooth"></i>
+                <i class="fas fa-volume-up"></i>
+                <i class="fas fa-battery-three-quarters"></i>
+            </div>
+            <div class="datetime" id="datetime"></div>
+        </div>
+    </div>
+
+    <!-- Desktop -->
+    <div id="desktop">
+        <!-- Desktop Icons -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" data-app="finder">
+                <i class="fas fa-folder"></i>
+                <span>Finder</span>
+            </div>
+            <div class="desktop-icon" data-app="safari">
+                <i class="fab fa-safari"></i>
+                <span>Safari</span>
+            </div>
+            <div class="desktop-icon" data-app="mail">
+                <i class="fas fa-envelope"></i>
+                <span>Mail</span>
+            </div>
+            <div class="desktop-icon" data-app="calculator">
+                <i class="fas fa-calculator"></i>
+                <span>计算器</span>
+            </div>
+            <div class="desktop-icon" data-app="notes">
+                <i class="fas fa-sticky-note"></i>
+                <span>备忘录</span>
+            </div>
+            <div class="desktop-icon" data-app="photos">
+                <i class="fas fa-images"></i>
+                <span>照片</span>
+            </div>
+        </div>
+
+        <!-- Windows Container -->
+        <div id="windows-container"></div>
+    </div>
+
+    <!-- Dock -->
+    <div id="dock">
+        <div class="dock-item" data-app="finder">
+            <i class="fas fa-folder"></i>
+            <span class="dock-label">Finder</span>
+        </div>
+        <div class="dock-item" data-app="safari">
+            <i class="fab fa-safari"></i>
+            <span class="dock-label">Safari</span>
+        </div>
+        <div class="dock-item" data-app="mail">
+            <i class="fas fa-envelope"></i>
+            <span class="dock-label">Mail</span>
+        </div>
+        <div class="dock-item" data-app="calculator">
+            <i class="fas fa-calculator"></i>
+            <span class="dock-label">计算器</span>
+        </div>
+        <div class="dock-item" data-app="notes">
+            <i class="fas fa-sticky-note"></i>
+            <span class="dock-label">备忘录</span>
+        </div>
+        <div class="dock-item" data-app="photos">
+            <i class="fas fa-images"></i>
+            <span class="dock-label">照片</span>
+        </div>
+        <div class="dock-separator"></div>
+        <div class="dock-item trash">
+            <i class="fas fa-trash"></i>
+            <span class="dock-label">垃圾篓</span>
+        </div>
+    </div>
+
+    <!-- Context Menu -->
+    <div id="context-menu" class="context-menu">
+        <div class="context-menu-item">新建文件夹</div>
+        <div class="context-menu-item">获取信息</div>
+        <div class="context-menu-item">复制</div>
+        <div class="context-menu-item">粘贴</div>
+        <div class="context-menu-separator"></div>
+        <div class="context-menu-item">清理废纸篓</div>
+    </div>
+
+    <!-- Spotlight Search -->
+    <div id="spotlight-search" class="spotlight-search">
+        <div class="spotlight-content">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Spotlight 搜索" id="spotlight-input">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
